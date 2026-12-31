@@ -39,7 +39,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SiteHeader />
         <main
           id="main-content"
-          className="mx-auto w-full max-w-2xl flex-1 px-6 py-14 sm:py-20"
+          className="mx-auto w-full max-w-3xl flex-1 px-6 py-16 sm:px-8 sm:py-24"
         >
           {children}
         </main>

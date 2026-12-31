@@ -9,7 +9,7 @@ export function SiteNav() {
 
   return (
     <nav aria-label="Primary">
-      <ul className="flex flex-wrap items-center gap-x-5 gap-y-2 sm:gap-x-6">
+      <ul className="flex flex-wrap items-center gap-x-4 gap-y-2 sm:gap-x-7">
         {NAV_ITEMS.map((item) => {
           const isActive =
             item.href === "/"
@@ -21,7 +21,7 @@ export function SiteNav() {
               <Link
                 href={item.href}
                 aria-current={isActive ? "page" : undefined}
-                className={`text-sm transition-colors ${
+                className={`text-[15px] transition-colors sm:text-base ${
                   isActive
                     ? "font-medium text-white underline decoration-muted-sage underline-offset-4"
                     : "text-muted-sage hover:text-white"
@@ -40,12 +40,12 @@ export function SiteNav() {
 export function SiteNavFallback() {
   return (
     <nav aria-label="Primary">
-      <ul className="flex flex-wrap items-center gap-x-5 gap-y-2 sm:gap-x-6">
+      <ul className="flex flex-wrap items-center gap-x-4 gap-y-2 sm:gap-x-7">
         {NAV_ITEMS.map((item) => (
           <li key={item.href}>
             <Link
               href={item.href}
-              className="text-sm text-muted-sage transition-colors hover:text-white"
+              className="text-[15px] text-muted-sage transition-colors hover:text-white sm:text-base"
             >
               {item.label}
             </Link>
